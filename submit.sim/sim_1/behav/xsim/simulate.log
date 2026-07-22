@@ -1,0 +1,15 @@
+Time resolution is 1 ps
+=========================================================
+  tb_pixel_capture -- starting
+=========================================================
+[Step 1] Pulse VSYNC -- frame start
+[Step 2] Drive 3 lines x 8 pixels = 24 writes expected
+--- captured 24 BRAM writes ---
+PASS  24 BRAM writes observed
+PASS  24/24 (addr, data) pairs match
+[Step 3] cam_ready=0 must gate off writes
+PASS  no writes while cam_ready=0
+=========================================================
+  RESULT : PASS
+=========================================================
+$finish called at time : 9800 ns : File "C:/Users/phu_a/VivadoProject/submit/submit.srcs/sim_1/imports/tb/tb_pixel_capture.v" Line 251

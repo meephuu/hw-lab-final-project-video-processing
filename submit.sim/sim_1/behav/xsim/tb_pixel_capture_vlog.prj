@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "D:/vivado/2025.2/Vivado/data/rsb/busdef" \
+"../../../../submit.srcs/sources_1/imports/commented/pixel_capture.v" \
+"../../../../submit.srcs/sim_1/imports/tb/tb_pixel_capture.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

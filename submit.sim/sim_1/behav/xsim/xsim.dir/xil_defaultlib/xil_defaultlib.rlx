@@ -1,0 +1,15 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/phu_a/VivadoProject/submit/submit.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sim_1/imports/tb/tb_frame_buffer.v,1778569050,verilog,,,,tb_frame_buffer,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+,,,,,,tb_pixel_capture,,,,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/cam_ctrl.v,1778569050,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/frame_buffer.v,,cam_ctrl,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/frame_buffer.v,1778731614,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sim_1/imports/tb/tb_frame_buffer.v,,frame_buffer,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/img_filter.v,1778731616,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sim_1/imports/tb/tb_img_filter.v,,img_filter,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/ov7670_init.v,1778569050,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/pixel_capture.v,,ov7670_init,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/pixel_capture.v,1778731702,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sim_1/imports/tb/tb_pixel_capture.v,,pixel_capture,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/project_top.v,1778569050,verilog,,,,project_top,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/sccb_master.v,1778569050,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/vga_sync.v,,sccb_master,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,
+C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/vga_sync.v,1778569050,verilog,,C:/Users/phu_a/VivadoProject/submit/submit.srcs/sources_1/imports/commented/project_top.v,,vga_sync,,,D:/vivado/2025.2/Vivado/data/rsb/busdef,,,,,

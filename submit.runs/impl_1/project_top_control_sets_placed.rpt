@@ -1,0 +1,101 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue May 12 14:12:17 2026
+| Host         : Phu running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file project_top_control_sets_placed.rpt
+| Design       : project_top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    23 |
+|    Minimum number of control sets                        |    23 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    94 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    23 |
+| >= 0 to < 4        |     4 |
+| >= 4 to < 6        |     2 |
+| >= 6 to < 8        |     4 |
+| >= 8 to < 10       |     4 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     1 |
+| >= 16              |     6 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              21 |           18 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              61 |           18 |
+| Yes          | No                    | No                     |              69 |           33 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             123 |           40 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++---------------------+-----------------------------------------+--------------------------------------+------------------+----------------+--------------+
+|     Clock Signal    |              Enable Signal              |           Set/Reset Signal           | Slice Load Count | Bel Load Count | Bels / Slice |
++---------------------+-----------------------------------------+--------------------------------------+------------------+----------------+--------------+
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_init/cam_rst_n_i_1_n_0     | u_cam_ctrl/u_init/mmcm_inst          |                1 |              1 |         1.00 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_sccb/sio_c_i_1_n_0         | u_cam_ctrl/u_init/mmcm_inst          |                1 |              1 |         1.00 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_sccb/sio_d_i_1_n_0         | u_cam_ctrl/u_init/mmcm_inst          |                1 |              1 |         1.00 |
+|  clk_25m_BUFG       | u_vga/vga_active                        |                                      |                1 |              1 |         1.00 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_init/state[3]_i_1_n_0      | u_cam_ctrl/u_init/mmcm_inst          |                2 |              4 |         2.00 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_sccb/bit_cnt[0]            | u_cam_ctrl/u_init/mmcm_inst          |                3 |              5 |         1.67 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_init/rom_idx[5]_i_1_n_0    | u_cam_ctrl/u_init/mmcm_inst          |                1 |              6 |         6.00 |
+| ~cam_pclk_IBUF_BUFG | u_capture/byte_a_0[0]                   |                                      |                7 |              7 |         1.00 |
+|  clk100_IBUF_BUFG   |                                         | u_cam_ctrl/u_sccb/clk_cnt[6]_i_1_n_0 |                1 |              7 |         7.00 |
+|  clk_25m_BUFG       |                                         |                                      |                7 |              7 |         1.00 |
+| ~cam_pclk_IBUF_BUFG | u_capture/row[0]                        | u_capture/vsync_fall                 |                2 |              8 |         4.00 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_sccb/gap_cnt_0[0]          | u_cam_ctrl/u_init/mmcm_inst          |                3 |              8 |         2.67 |
+| ~cam_pclk_IBUF_BUFG | u_capture/col[0]                        | u_capture/RSTC                       |                2 |              9 |         4.50 |
+|  clk100_IBUF_BUFG   |                                         | u_cam_ctrl/u_init/mmcm_inst          |                2 |              9 |         4.50 |
+|  clk_25m_BUFG       | u_vga/v_cnt[0]                          | u_cam_ctrl/u_init/mmcm_inst          |                2 |             10 |         5.00 |
+| ~cam_pclk_IBUF_BUFG | u_capture/bram_wdata[11]_i_1_n_0        |                                      |                9 |             12 |         1.33 |
+| ~cam_pclk_IBUF_BUFG |                                         |                                      |               11 |             14 |         1.27 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_init/sccb_data[7]_i_1_n_0  | u_cam_ctrl/u_init/mmcm_inst          |                7 |             17 |         2.43 |
+|  clk_25m_BUFG       |                                         | u_vga/h_cnt[9]_i_1_n_0               |                8 |             22 |         2.75 |
+|  clk_25m_BUFG       |                                         | xclk_slow                            |                7 |             23 |         3.29 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_init/delay_cnt[25]_i_1_n_0 | u_cam_ctrl/u_init/mmcm_inst          |               10 |             26 |         2.60 |
+|  clk100_IBUF_BUFG   | u_cam_ctrl/u_sccb/shift_reg_1[0]        | u_cam_ctrl/u_init/mmcm_inst          |                5 |             27 |         5.40 |
+| ~cam_pclk_IBUF_BUFG | u_capture/bram_waddr[16]_i_1_n_0        |                                      |               16 |             49 |         3.06 |
++---------------------+-----------------------------------------+--------------------------------------+------------------+----------------+--------------+
+
+
